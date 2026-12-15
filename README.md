@@ -207,3 +207,7 @@ Focused on applying economic reasoning, statistical methods, artificial intellig
 ---
 
 *Transforming unstructured textual information into meaningful analytical insights through Natural Language Processing and data science.*
+
+
+https://github.com/user-attachments/assets/d73e6753-08ed-4d36-ab0d-9790207b325b
+
