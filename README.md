@@ -5,6 +5,15 @@
 ![Sentiment Analysis](https://img.shields.io/badge/Sentiment%20Analysis-6A5ACD?style=for-the-badge)
 ![Text Analytics](https://img.shields.io/badge/Text%20Analytics-0078D4?style=for-the-badge)
 ![Data Science](https://img.shields.io/badge/Data%20Science-F7931E?style=for-the-badge)
+## 🎥 Project Demonstration
+
+Watch the video demonstration of the Sentiment Analysis project.
+
+[▶️ Watch Project Demo]
+
+https://github.com/user-attachments/assets/d06d2194-3995-4cac-b88c-802235a2600a
+
+
 
 ## Project Overview
 
@@ -209,5 +218,4 @@ Focused on applying economic reasoning, statistical methods, artificial intellig
 *Transforming unstructured textual information into meaningful analytical insights through Natural Language Processing and data science.*
 
 
-https://github.com/user-attachments/assets/d73e6753-08ed-4d36-ab0d-9790207b325b
 
