@@ -125,7 +125,18 @@ Sentiment analysis has potential applications across multiple analytical domains
 | Public Policy Research | Investigating public opinions and perceptions |
 
 These applications illustrate the broader relevance of sentiment analysis rather than independently validated capabilities of this project.
+## Repository Structure
 
+```text
+Sentiment_Analysis/
+├── Sentiment_Analysis.ipynb
+├── index.html
+└── README.md
+```
+
+- `Sentiment_Analysis.ipynb`: Jupyter Notebook containing the sentiment analysis workflow.
+- `index.html`: HTML file included in the project.
+- `README.md`: Project documentation and usage instructions.
 ## Getting Started
 
 ### 1. Clone the Repository
